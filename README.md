@@ -1,7 +1,10 @@
 # Game Sudoku Đối Kháng Qua Server
 
 - **Project Code:** UDM_17
-- **Trạng thái:** Đang phân tích và phát triển.
+- **Trạng thái:** ĐÃ HOÀN THIỆN DỰ ÁN
+
+**LINK YOUTUBE:**
+https://youtu.be/jFl0IvTUFos
 
 ## 1. Giới thiệu
 Xây dựng trò chơi Sudoku đối kháng giữa hai người chơi thông qua mô hình Client–Server. Server quản lý trận đấu, kiểm tra nước đi và xác định kết quả.
